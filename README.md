@@ -1,8 +1,12 @@
 # Hi, I'm Girraj Sharma 👋
 
-I’m learning software development by building practical projects—from a full-stack learning portal to browser games and data exercises.
+I build practical software projects across web development, machine learning, and data analysis—with a focus on useful, accessible applications.
 
-## 🚀 Featured project
+## 🚀 Featured projects
+
+### [AgriVision AI](https://github.com/I-GirrajSharma/AgriVision-AI)
+
+An AI-powered crop disease detection system built with **Python**, **TensorFlow**, **MobileNetV2**, and **Streamlit**. It identifies 15 PlantVillage classes across pepper, potato, and tomato leaves, provides disease information, tracks predictions in SQLite, and achieved **97.96% test accuracy**.
 
 ### [Mini LMS](https://github.com/I-GirrajSharma/Mini-LMS)
 
@@ -17,12 +21,12 @@ A database-backed university learning portal built with **React + Vite**, **Node
 
 ## 💻 Technologies in my projects
 
-`HTML` · `CSS` · `JavaScript` · `React` · `Vite` · `Node.js` · `Express` · `SQLite`
+`Python` · `TensorFlow` · `Streamlit` · `Scikit-learn` · `SQLite` · `HTML` · `CSS` · `JavaScript` · `React` · `Vite` · `Node.js` · `Express`
 
 ## 🌱 What I'm exploring
 
 - Building responsive, accessible web interfaces
-- Connecting frontends, APIs, and databases
+- Connecting frontends, APIs, databases, and machine-learning models
 - Exploring datasets carefully and documenting their limitations
 
 ---
