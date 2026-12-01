@@ -27,4 +27,4 @@ A database-backed university learning portal built with **React + Vite**, **Node
 
 ---
 
-*Learning one project at a time.*
+## 🤝 Connect  [LinkedIn](https://www.linkedin.com/in/begirraj/)  ---  *Learning one project at a time.*
